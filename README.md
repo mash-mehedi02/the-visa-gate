@@ -75,13 +75,9 @@ npm run dev:web
 
 ---
 
-## Pre-seeded Demo Credentials
+## Accounts & Access
 
-| Role | Username / Identifier | Password | Access Level |
-|---|---|---|---|
-| **System Admin** | `admin@thevisagate.com` | `AdminSecureGate2026!` | Full Control & Settings |
-| **Operations Staff** | `staff@thevisagate.com` | `StaffGate2026!` | Client & Workflow Management |
-| **Client** | `A12345678` (Passport #) | `ClientPass2026!` | Read-only Tracking Portal |
+User accounts are created by an administrator inside the system. No demo or default credentials are published with this repository. Initial administrator credentials must be set through environment variables at deployment time and changed on first login.
 
 ---
 
